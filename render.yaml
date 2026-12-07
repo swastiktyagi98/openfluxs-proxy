@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: openfluxs-proxy
+    runtime: docker
+    plan: free
+    envVars:
+      - key: APP_API_KEY
+        generateValue: true
